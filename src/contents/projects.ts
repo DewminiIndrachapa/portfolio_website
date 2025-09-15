@@ -13,7 +13,7 @@ export const projects: Project[] = [
         title: 'Portfolio Website',
         description: 'My personal portfolio website showcasing my projects and skills.',
         technologies: ['Next.js', 'Tailwind CSS', 'Typescript', 'Framer Motion'],
-        githubLink: 'https://github.com/Adithyahewage/portfolio_website',
+        githubLink: 'https://github.com/DewminiIndrachapa/portfolio_website',
         demoLink: 'https://adithyahewage-portfolio.vercel.app/',
         image: '/projects/portfolioimage.png',
       },
